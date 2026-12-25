@@ -10,8 +10,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🏆_9×_International_Math_Finals_Medalist-A371F7?style=for-the-badge" alt="9× International Mathematics Finals Medalist" />
+  <img src="https://img.shields.io/badge/🏆_10×_International_Math_Finals_Medalist-A371F7?style=for-the-badge" alt="10× International Mathematics Finals Medalist" />
   <img src="https://img.shields.io/badge/💻_2×_National_IT_Olympiad_Finalist-A371F7?style=for-the-badge" alt="2× National IT Olympiad Finalist" />
+  <img src="https://img.shields.io/badge/🥇_1st_in_Regional_Math_%26_IT_Olympiads_2026-A371F7?style=for-the-badge" alt="1st place in the regional rounds of the National Mathematics and IT Olympiads, 2026" />
 </p>
 
 </div>
@@ -22,7 +23,7 @@
 
 I'm Teodor — a **full-stack web developer and researcher** with **5+ years of hands-on experience**, based in Veliko Tarnovo, Bulgaria. I build complete web applications end to end, from React and Next.js front ends to Node, Flask, and Laravel back ends with SQL data layers — and I'm equally at home with the harder problems underneath: applied mathematics, security, and algorithms.
 
-My recent work spans an **AI-powered education platform** with real-time analytics, a **Next.js marketplace** with crypto and card payments, and a **research project** that protects images using error-correcting codes. I care about clean architecture, secure authentication, and shipping things that run in production — an engineering mindset built on a decade of competitive mathematics and informatics.
+My recent work spans an **AI-powered education platform** with real-time analytics, a **Next.js marketplace** with crypto and card payments, and a **research project** that protects images using error-correcting codes. I care about clean architecture, secure authentication, and shipping things that run in production — an engineering mindset built on more than a decade of competitive mathematics and informatics.
 
 - 🧩 Full-stack across **three ecosystems** — JavaScript/TypeScript (React, Next.js, Node), Python (Flask), and PHP (Laravel)
 - 🤖 Built **AI-driven and real-time** features — OpenAI quiz generation, Socket.IO notifications
@@ -35,36 +36,59 @@ My recent work spans an **AI-powered education platform** with real-time analyti
 ## 🏆 Competitions & Achievements
 
 > [!IMPORTANT]
-> A decade in **competitive mathematics and informatics** — **9 medals at international mathematics finals** plus multiple **national titles in software development**. It's the foundation behind my work in algorithms, cryptography, and error-correcting codes.
+> More than a decade in **competitive mathematics and informatics** — **10 medals at international mathematics finals** plus multiple **national titles in software development**. It's the foundation behind my work in algorithms, cryptography, and error-correcting codes.
 
 **Mathematics**
-- 🥇 **9 medals at the international finals** of *Mathematics Without Borders* (Nesebar), including gold
+- 🏆 **10 medals at the international finals** of *Mathematics Without Borders* (Nesebar) — 2 gold · 5 silver · 3 bronze, most recently in 2026
+- 🥇 **1st place — National Olympiad in Mathematics**, regional round (2026), up from 2nd in 2025
 - 🥇 **1st place — European Kangaroo**
-- 🏅 **National medalist — Ivan Salabashev Mathematics Tournament**
+- 🏅 **3× national medalist — Ivan Salabashev Mathematics Tournament**
 - 💯 **Perfect 100/100** on the National Mathematics Exam · **GPA 6.00** (highest)
 
 **Informatics & Development**
+- 🥇 **1st place with a maximum score — National Olympiad in Information Technology**, regional round (2026)
+- 🏅 **National Olympiad in Information Technology** — 2-time finalist; Top 10 nationally (Software Applications, 2025)
 - 🥇 **1st place — "IT World"**, *Website / hand-coded* category (2023 · 2024 · 2025)
-- 🏅 **National Olympiad in Information Technology** — 2-time finalist; Top 10 nationally (Software Applications)
 - 🥉 **SoftUniada** — 3rd place (2023 & 2024)
+
+**Research**
 - 🎓 **Invited to interview for the Research Science Institute (RSI) @ MIT** — via the Student Institute of Mathematics & Informatics
+- 🔬 **Special award — 53rd Spring Conference of the Union of Bulgarian Mathematicians**, Student Section (2024)
 
 <details>
 <summary><b>View full competition history</b></summary>
 
 <br>
 
-- **Mathematics Without Borders** *(international)* — 9 medals across the international finals, including two golds (2016, 2018) and further silver/bronze finishes through 2025; numerous gold, silver and bronze medals across the autumn, winter and spring rounds.
-- **European Kangaroo** — 1st place, plus multiple regional and national placements.
-- **Ivan Salabashev Mathematics Tournament** — national silver and bronze medals; regional 1st places.
-- **Chernorizets Hrabar Mathematics Tournament** — 1st and 2nd place (regional).
-- **Christmas, Easter & Pythagoras mathematics competitions** — multiple 1st places and medals.
-- **National Olympiad in Information Technology** — 2-time national-round finalist; 10th nationally in *Software Applications* (2025).
+**Mathematics**
+
+- **Mathematics Without Borders** *(international)*
+  - **International finals — 10 medals:** 🥇 2016, 2018 · 🥈 2017, 2019, 2021, 2023, 2025 · 🥉 2020, 2024, 2026
+  - **Autumn, winter and spring rounds — 26 medals:** 7 gold · 12 silver · 7 bronze
+- **National Olympiad in Mathematics** — regional round: 1st place (2026), 2nd place (2025).
+- **European Kangaroo** — 1st place (2021 regional round, 2023); 2nd place (2018 and 2022 regional rounds, 2024, 2026); 5th place (2025).
+- **Ivan Salabashev Mathematics Tournament** — national ranking: one silver and two bronze medals; regional: two 1st places.
+- **Chernorizets Hrabar Mathematics Tournament** — regional: 1st place (2018), 2nd place (2019).
+- **Christmas & Easter mathematics competitions** — five 1st places, plus further 2nd places and medals.
+- **Pythagoras Mathematics Competition** — 2nd place (2019).
+
+**Informatics & Development**
+
+- **National Olympiad in Information Technology** — 2-time national-round finalist (2023, 2025); 10th nationally in *Software Applications* (2025); 1st place with a maximum score in the regional round (2026).
 - **"IT World"** — 1st place, *Website / hand-coded* category (2023, 2024, 2025).
 - **SoftUniada** — 3rd place (2023, 2024).
-- **"John Atanasoff" National IT Tournament** — 5th place.
-- **Student Institute of Mathematics & Informatics** — conference medal; invited to interview for the Research Science Institute (RSI) at MIT.
-- **Academic** — GPA 6.00 (highest); National Mathematics Exam 100/100.
+- **"John Atanasoff" National IT Tournament** — 5th place (2023).
+
+**Research**
+
+- **Student Institute of Mathematics & Informatics** — medal at the 24th Student Conference (2024); invited to interview for the Research Science Institute (RSI) at MIT.
+- **53rd Spring Conference of the Union of Bulgarian Mathematicians** — special award from the Student Section (2024).
+- **Innofair 2024** — participant; invited to the Summer Research School of the Student Institute of Mathematics & Informatics.
+
+**Languages & Academic**
+
+- **National Pearson English Competition** — reached the national final round (2021); most recently competed at PTE General Level 4 (CEFR C1).
+- **Academic** — GPA 6.00 (highest); National Mathematics Exam 100/100; school honours certificate and silver badge three years running (2024, 2025, 2026).
 
 </details>
 
